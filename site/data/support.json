@@ -14278,5 +14278,19 @@
     "dDay": 999,
     "summary": null,
     "source": "bizinfo"
+  },
+  {
+    "id": "PBLN_000000000128246",
+    "title": "2026년 12월 문화산업특화보증 공고",
+    "category": "금융,서울,부산,대구,인천,전남광주,대전,울산,세종,경기,강원,충북,충남,전북,경북,경남,제주,문화콘텐츠제작사,2026,콘서트,뮤지컬,예능,음악,애니메이션,캐릭터,만화,출판,콘텐츠기업,드라마,공연,방송,영화,한국콘텐츠진흥원,문화체육관광부,신용보증기금,게임,문화산업특화보증",
+    "organization": "문화체육관광부",
+    "executor": "한국콘텐츠진흥원",
+    "startDate": "",
+    "endDate": "",
+    "registDate": "2026-12-03 09:56:38",
+    "detailUrl": "https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128246",
+    "dDay": 999,
+    "summary": null,
+    "source": "bizinfo"
   }
 ]
