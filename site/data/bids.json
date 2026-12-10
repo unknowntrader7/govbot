@@ -1,35 +1,5 @@
 [
   {
-    "id": "g2b_R26BK01798924_000",
-    "title": "2027년 서울문화재단 정보화사업 통합개선 운영",
-    "category": "용역",
-    "organization": "재단법인서울문화재단",
-    "executor": "재단법인서울문화재단",
-    "startDate": "2026-10-29",
-    "endDate": "2026-12-09",
-    "registDate": "2026-10-29",
-    "detailUrl": "https://www.g2b.go.kr:8340/search.do?bidno=R26BK01798924",
-    "dDay": 0,
-    "summary": "제한경쟁",
-    "source": "g2b",
-    "budget": 1158091818
-  },
-  {
-    "id": "g2b_R26BK01799525_000",
-    "title": "AI기반 해안경계작전체계(지작사) 2차 선행연구 용역",
-    "category": "용역",
-    "organization": "국방부 국군재정관리단",
-    "executor": "육군군수사령부",
-    "startDate": "2026-10-29",
-    "endDate": "2026-12-09",
-    "registDate": "2026-10-29",
-    "detailUrl": "https://www.g2b.go.kr:8340/search.do?bidno=R26BK01799525",
-    "dDay": 0,
-    "summary": "제한경쟁",
-    "source": "g2b",
-    "budget": 82749091
-  },
-  {
     "id": "g2b_R26BK01797838_000",
     "title": "하남시 영상정보처리기기(CCTV) 및 CCTV 통합관제센터 유지관리 용역",
     "category": "용역",
@@ -39,7 +9,7 @@
     "endDate": "2026-12-10",
     "registDate": "2026-10-29",
     "detailUrl": "https://www.g2b.go.kr:8340/search.do?bidno=R26BK01797838",
-    "dDay": 1,
+    "dDay": 0,
     "summary": "제한경쟁",
     "source": "g2b",
     "budget": 1821725455
@@ -54,7 +24,7 @@
     "endDate": "2026-12-16",
     "registDate": "2026-11-05",
     "detailUrl": "https://www.g2b.go.kr:8340/search.do?bidno=R26BK01812241",
-    "dDay": 7,
+    "dDay": 6,
     "summary": "제한경쟁",
     "source": "g2b",
     "budget": 400000000
@@ -69,7 +39,7 @@
     "endDate": "2026-12-17",
     "registDate": "2026-11-06",
     "detailUrl": "https://www.g2b.go.kr:8340/search.do?bidno=R26BK01814625",
-    "dDay": 8,
+    "dDay": 7,
     "summary": "제한경쟁",
     "source": "g2b",
     "budget": 892363636
@@ -84,7 +54,7 @@
     "endDate": "2027-02-11",
     "registDate": "2026-10-19",
     "detailUrl": "https://www.g2b.go.kr:8340/search.do?bidno=R26BK01776320",
-    "dDay": 64,
+    "dDay": 63,
     "summary": "제한경쟁",
     "source": "g2b",
     "budget": 64813179608
@@ -99,7 +69,7 @@
     "endDate": "2027-07-27",
     "registDate": "2026-07-21",
     "detailUrl": "https://www.g2b.go.kr:8340/search.do?bidno=R26BK01643414",
-    "dDay": 230,
+    "dDay": 229,
     "summary": "수의계약",
     "source": "g2b",
     "budget": 94999973
@@ -114,7 +84,7 @@
     "endDate": "2027-07-29",
     "registDate": "2026-07-13",
     "detailUrl": "https://www.g2b.go.kr:8340/search.do?bidno=R26BK01629510",
-    "dDay": 232,
+    "dDay": 231,
     "summary": "제한경쟁",
     "source": "g2b",
     "budget": 72727273
@@ -28299,7 +28269,7 @@
     "endDate": "2029-10-12",
     "registDate": "2026-04-13",
     "detailUrl": "https://www.g2b.go.kr:8340/search.do?bidno=R26BK01450117",
-    "dDay": 1038,
+    "dDay": 1037,
     "summary": "일반경쟁",
     "source": "g2b",
     "budget": 0
@@ -28314,7 +28284,7 @@
     "endDate": "2034-03-31",
     "registDate": "2026-02-24",
     "detailUrl": "https://www.g2b.go.kr:8340/search.do?bidno=20230546490",
-    "dDay": 2669,
+    "dDay": 2668,
     "summary": "제한경쟁",
     "source": "g2b",
     "budget": 47727272727
@@ -28329,7 +28299,7 @@
     "endDate": "2037-02-25",
     "registDate": "2026-08-10",
     "detailUrl": "https://www.g2b.go.kr:8340/search.do?bidno=R25BK01244337",
-    "dDay": 3731,
+    "dDay": 3730,
     "summary": "일반경쟁",
     "source": "g2b",
     "budget": 0
@@ -28344,7 +28314,7 @@
     "endDate": "2037-03-28",
     "registDate": "2026-06-30",
     "detailUrl": "https://www.g2b.go.kr:8340/search.do?bidno=R26BK01607924",
-    "dDay": 3762,
+    "dDay": 3761,
     "summary": "일반경쟁",
     "source": "g2b",
     "budget": 13636363636
@@ -28359,7 +28329,7 @@
     "endDate": "2037-03-28",
     "registDate": "2026-10-14",
     "detailUrl": "https://www.g2b.go.kr:8340/search.do?bidno=R26BK01607924",
-    "dDay": 3762,
+    "dDay": 3761,
     "summary": "일반경쟁",
     "source": "g2b",
     "budget": 20181818181
